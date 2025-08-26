@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import io.github.palexdev.materialfx.controls.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox maxHeight="745.0" maxWidth="400.0" minHeight="577.0" minWidth="400.0" prefHeight="577.0" prefWidth="400.0" styleClass="vien" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.qlpmt.Inf_TK_controller">
+    <AnchorPane maxHeight="745.0" maxWidth="400.0" minHeight="572.0" minWidth="400.0" prefHeight="572.0" prefWidth="400.0" style="-fx-background-color: white;">
+        <children>
+            <Text fill="#22D148" layoutX="27.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="TÀI KHOẢN" wrappingWidth="282.13676261901855">
+                <font>
+                    <Font name="Cascadia Code Bold" size="30.0" />
+                </font>
+            </Text>
+            <ImageView fx:id="exit" fitHeight="25.0" fitWidth="25.0" layoutX="367.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="8.0" AnchorPane.topAnchor="13.0">
+                <image>
+                    <Image url="@images/close.png" />
+                </image>
+            </ImageView>
+            <ImageView fx:id="minimize" fitHeight="20.0" fitWidth="19.0" layoutX="434.0" layoutY="16.0" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="40.0" AnchorPane.topAnchor="17.0">
+                <image>
+                    <Image url="@images/minus (1).png" />
+                </image>
+            </ImageView>
+            <Text fill="#22D148" layoutX="27.0" layoutY="208.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Email" wrappingWidth="192.1367473602295">
+                <font>
+                    <Font name="Cascadia Code Bold" size="22.0" />
+                </font>
+            </Text>
+            <BorderPane layoutX="27.0" layoutY="223.0" maxWidth="416.0" minWidth="345.0" prefHeight="57.0" prefWidth="345.0">
+            <center>
+                    <MFXTextField fx:id="Email" maxHeight="40.0" maxWidth="416.0" minHeight="40.0" minWidth="312.0" prefHeight="40.0" prefWidth="312.0" styleClass="fontStd2" BorderPane.alignment="CENTER">
+                        <BorderPane.margin>
+                            <Insets bottom="2.0" left="5.0" right="5.0" top="2.0" />
+                        </BorderPane.margin>
+                        <font>
+                            <Font name="Cascadia Code" size="20.0" />
+                        </font></MFXTextField>
+            </center>
+            </BorderPane>
+            <Button fx:id="luu" layoutX="30.0" layoutY="492.0" mnemonicParsing="false" prefHeight="45.0" prefWidth="145.0" style="-fx-background-color: green;" styleClass="button" text="LƯU" textFill="WHITE">
+                <font>
+                    <Font name="Cascadia Code Bold" size="25.0" />
+                </font>
+            </Button>
+            <Button fx:id="huy" layoutX="231.0" layoutY="492.0" mnemonicParsing="false" prefHeight="41.0" prefWidth="135.0" style="-fx-background-color: red;" styleClass="button" text="HỦY" textFill="WHITE">
+                <font>
+                    <Font name="Cascadia Code Bold" size="25.0" />
+                </font>
+            </Button>
+         <Text fill="#22D148" layoutX="27.0" layoutY="84.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vị trí" wrappingWidth="192.1367473602295">
+            <font>
+               <Font name="Cascadia Code Bold" size="22.0" />
+            </font>
+         </Text>
+         <BorderPane fx:id="bs" layoutX="27.0" layoutY="95.0" prefHeight="41.0" prefWidth="166.0" styleClass="chooser">
+            <center>
+               <Text fx:id="bstxt" fill="#22D148" strokeType="OUTSIDE" strokeWidth="0.0" text="Bác Sĩ" textAlignment="CENTER" wrappingWidth="90.4290828704834" BorderPane.alignment="CENTER">
+                  <font>
+                     <Font name="Cascadia Code Bold" size="20.0" />
+                  </font>
+               </Text>
+            </center>
+         </BorderPane>
+         <BorderPane fx:id="nv" layoutX="213.0" layoutY="95.0" prefHeight="41.0" prefWidth="166.0" styleClass="chooser">
+            <center>
+               <Text fx:id="nvtxt" fill="#7b7b7b" strokeType="OUTSIDE" strokeWidth="0.0" text="Nhân viên" textAlignment="CENTER" wrappingWidth="90.4290828704834" BorderPane.alignment="CENTER">
+                  <font>
+                     <Font name="Cascadia Code Bold" size="20.0" />
+                  </font>
+               </Text>
+            </center>
+         </BorderPane>
+         <Text fill="#22D148" layoutX="27.0" layoutY="170.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Tài khoản:" wrappingWidth="192.1367473602295">
+            <font>
+               <Font name="Cascadia Code Bold" size="22.0" />
+            </font>
+         </Text>
+            <Text fx:id="usernamee" layoutX="136.0" layoutY="170.0" strokeType="OUTSIDE" strokeWidth="0.0" text="username" wrappingWidth="192.1367473602295">
+                <font>
+                    <Font name="Cascadia Code Bold" size="22.0" />
+                </font>
+            </Text>
+
+         <Text fill="#22D148" layoutX="27.0" layoutY="400.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Mật khẩu " wrappingWidth="192.1367473602295">
+            <font>
+               <Font name="Cascadia Code Bold" size="22.0" />
+            </font>
+         </Text>
+            <Text fill="#22D148" layoutX="27.0" layoutY="306.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Họ Tên" wrappingWidth="192.1367473602295">
+                <font>
+                    <Font name="Cascadia Code Bold" size="22.0" />
+                </font>
+            </Text>
+            <MFXPasswordField fx:id="matkhau" layoutX="30.0" layoutY="420.0" maxHeight="40.0" maxWidth="416.0" minHeight="40.0" minWidth="303.0" prefHeight="40.0" prefWidth="339.0" styleClass="fontStd2" BorderPane.alignment="CENTER">
+                <font>
+                    <Font name="Cascadia Code" size="20.0" />
+                </font>
+            </MFXPasswordField>
+              <MFXTextField fx:id="hoten" layoutX="30.0" layoutY="323.0" maxHeight="40.0" maxWidth="416.0" minHeight="40.0" minWidth="312.0" prefHeight="40.0" prefWidth="339.0" styleClass="fontStd2"
+              >
+                  <font>
+                      <Font name="Cascadia Code" size="20.0" />
+                  </font>
+              </MFXTextField>
+
+
+        </children>
+    </AnchorPane>
+
+</VBox>

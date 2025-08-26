@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+<?import io.github.palexdev.materialfx.controls.MFXComboBox?>
+<?import io.github.palexdev.materialfx.controls.MFXPaginatedTableView?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="doanh_thu_root_node" prefHeight="600.0" prefWidth="930.0" style="-fx-background-color: #D5FFD4" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.qlpmt.incomeController">
+
+
+   <Pane fx:id="line_chart_pane" layoutX="23.0" layoutY="123.0" prefHeight="458.0" prefWidth="883.0" style="-fx-background-color: #FFFFFF; -fx-border-radius: 10px; -fx-background-radius: 10px">
+       <LineChart fx:id="doanhThu_line_chart" layoutY="15.0" prefHeight="419.0" prefWidth="883.0">
+           <xAxis>
+               <CategoryAxis side="BOTTOM" />
+           </xAxis>
+           <yAxis>
+               <NumberAxis side="LEFT" />
+           </yAxis>
+       </LineChart>
+   </Pane>
+    <Text fill="#22D148" layoutX="23.0" layoutY="41.0" text="DOANH THU THEO THÁNG" wrappingWidth="458.9054412841797">
+        <font>
+            <Font name="Cascadia Code Bold" size="30.0" />
+        </font>
+    </Text>
+
+    <MFXPaginatedTableView id="doanhThu_table" fx:id="doanhThu" layoutX="23.0" layoutY="123.0" maxWidth="-Infinity" minWidth="-Infinity" prefHeight="458.0" prefWidth="883.0" rowsPerPage="11">
+
+    </MFXPaginatedTableView>
+
+   <MFXButton fx:id="bangSoLieu" buttonType="RAISED" layoutX="172.0" layoutY="72.0" prefHeight="34.0" prefWidth="130.0" rippleColor="#D5FFD4" text="Bảng số liệu" textFill="#22D148">
+      <font>
+         <Font name="Cascadia Code Bold" size="14.0" />
+      </font>
+   </MFXButton>
+
+   <MFXButton fx:id="bieuDo" buttonType="RAISED" layoutX="23.0" layoutY="72.0" prefHeight="34.0" prefWidth="130.0" rippleColor="#D5FFD4" text="Biểu đồ" textFill="#22D148">
+      <font>
+         <Font name="Cascadia Code Bold" size="14.0" />
+      </font>
+   </MFXButton>
+
+   <MFXComboBox fx:id="month_combobox" floatingText="Tháng" layoutX="567.0" layoutY="69.0" prefHeight="32.0" prefWidth="130.0" />
+
+   <MFXComboBox fx:id="year_combobox" floatingText="Năm" layoutX="756.0" layoutY="69.0" prefHeight="32.0" prefWidth="130.0" />
+   <MFXComboBox fx:id="chart_month_combobox" floatingText="Tháng" layoutX="567.0" layoutY="69.0" prefHeight="32.0" prefWidth="130.0" />
+   <MFXComboBox fx:id="chart_year_combobox" floatingText="Năm" layoutX="756.0" layoutY="69.0" prefHeight="32.0" prefWidth="130.0" />
+
+</AnchorPane>

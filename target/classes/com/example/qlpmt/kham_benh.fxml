@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import io.github.palexdev.materialfx.controls.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="607.0" prefWidth="920.0" stylesheets="@../../../style.css" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.qlpmt.KhamBenh.kham_benhController">
+    <VBox layoutX="-0.8" layoutY="0.8" prefHeight="607.0" prefWidth="926.0" style="-fx-background-color: #e6ffea;" stylesheets="@../../../style.css" AnchorPane.bottomAnchor="-1.0" AnchorPane.leftAnchor="-1.0" AnchorPane.rightAnchor="-5.0" AnchorPane.topAnchor="1.0">
+      <children>
+         <BorderPane prefHeight="46.0" prefWidth="894.0">
+            <left>
+               <Label prefHeight="34.0" prefWidth="444.0" styleClass="header" stylesheets="@../../../style.css" text="DANH SÁCH KHÁM BỆNH" BorderPane.alignment="CENTER">
+                  <font>
+                     <Font name="System Bold" size="30.0" />
+                  </font>
+                  <BorderPane.margin>
+                     <Insets left="20.0" />
+                  </BorderPane.margin>
+               </Label>
+            </left>
+            <VBox.margin>
+               <Insets top="5.0" />
+            </VBox.margin>
+         </BorderPane>
+         <BorderPane prefHeight="38.0" prefWidth="828.0">
+            <left>
+               <MFXTextField id="search_txtbox" fx:id="search_txtbox" floatMode="DISABLED" layoutX="567.0" layoutY="58.0" prefHeight="30.0" prefWidth="391.0">
+                  <leadingIcon>
+                     <ImageView fitHeight="15.0" fitWidth="15.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                           <Image url="@images/search.png" />
+                        </image>
+                     </ImageView>
+                  </leadingIcon>
+                  <BorderPane.margin>
+                     <Insets left="20.0" />
+                  </BorderPane.margin>
+               </MFXTextField>
+            </left>
+            <VBox.margin>
+               <Insets />
+            </VBox.margin>
+            <left>
+               <MFXDatePicker fx:id="NgayKhamPicker" prefHeight="17.0" prefWidth="150.0" styleClass="mfx-date-picker" stylesheets="@../../../style.css" BorderPane.alignment="CENTER">
+                  <opaqueInsets>
+                     <Insets />
+                  </opaqueInsets>
+                  <BorderPane.margin>
+                     <Insets left="20.0" right="23.0" />
+                  </BorderPane.margin>
+                  <cursor>
+                     <Cursor fx:constant="HAND" />
+                  </cursor>
+               </MFXDatePicker>
+            </left>
+            <right>
+               <MFXTextField id="search_txtbox" fx:id="search_txtbox" floatMode="DISABLED" prefHeight="30.0" prefWidth="338.0" BorderPane.alignment="CENTER">
+                  <leadingIcon>
+                     <ImageView fitHeight="15.0" fitWidth="15.0" pickOnBounds="true" preserveRatio="true">
+                        <image>
+                           <Image url="@images/search.png" />
+                        </image>
+                     </ImageView>
+                  </leadingIcon>
+                  <BorderPane.margin>
+                     <Insets left="20.0" right="20.0" />
+                  </BorderPane.margin>
+               </MFXTextField>
+            </right>
+         </BorderPane>
+         <BorderPane prefHeight="446.0" prefWidth="926.0">
+            <center>
+               <MFXPaginatedTableView fx:id="table_bn" prefHeight="443.0" prefWidth="883.0" rowsPerPage="10" styleClass="font15" stylesheets="@../../../style.css" BorderPane.alignment="CENTER">
+                  <padding>
+                     <Insets bottom="7.0" top="7.0" />
+                  </padding>
+               </MFXPaginatedTableView>
+            </center>
+            <VBox.margin>
+               <Insets top="10.0" />
+            </VBox.margin>
+         </BorderPane>
+         <BorderPane prefHeight="52.0" prefWidth="869.0">
+            <right>
+               <Button fx:id="add_butt" mnemonicParsing="false" onAction="#add" prefHeight="44.0" prefWidth="32.0" styleClass="buttonPlus" stylesheets="@../../../style.css" text="+" textFill="WHITE" BorderPane.alignment="CENTER">
+                  <tooltip>
+                     <Tooltip text="Thêm khách hàng"/>
+                  </tooltip>
+                  <font>
+                     <Font name="Cascadia Code Bold" size="24.0" />
+                  </font>
+                  <BorderPane.margin>
+                     <Insets top="8.0" />
+                  </BorderPane.margin>
+                  <cursor>
+                     <Cursor fx:constant="HAND" />
+                  </cursor></Button>
+            </right>
+            <VBox.margin>
+               <Insets left="20.0" right="23.0" />
+            </VBox.margin>
+         </BorderPane>
+      </children></VBox>
+</AnchorPane>

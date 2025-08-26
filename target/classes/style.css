@@ -1,0 +1,238 @@
+.square-border-pane {
+    -fx-shape: "M0,0h100a10,10 0 0 1 10,10v100a10,10 0 0 1 -10,10h-100a10,10 0 0 1 -10,-10v-100a10,10 0 0 1 10,-10z";
+    -fx-background-color:  #e6ffea;
+}
+.square-border-pane-none {
+    -fx-shape: "M0,0h100a10,10 0 0 1 10,10v100a10,10 0 0 1 -10,10h-100a10,10 0 0 1 -10,-10v-100a10,10 0 0 1 10,-10z";
+    -fx-background-color:  #FFFFFF;
+}
+.mfx-radio-button:selected {
+    -mfx-dot-color: #22D148;
+}
+.radioGend .radio-button .dot {
+    -fx-fill: #22D148;
+}
+.mfx-radio-button:selected .radio {
+    -fx-stroke: #22D148;
+}
+
+.mfx-radio-button .dot {
+    -fx-fill: #22D148;
+}
+
+.mfx-radio-button .mfx-ripple-generator {
+    -mfx-ripple-color: #D5FFD4;
+}
+.button {
+    -fx-background-radius: 10px;
+    -fx-background-color:  #22D148;
+}
+.rounded-anchor-pane {
+    -fx-background-radius: 12px;
+    -fx-background-color:  #FFFFFF;
+}
+.rounded-anchor-pane2 {
+    -fx-background-radius: 10px;
+    -fx-border-color: black;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-color:  #E1F8F6;
+}
+.chooser {
+    -fx-background-radius: 10px;
+    -fx-border-color: #22D148;
+    -fx-border-width: 2px;
+    -fx-border-radius: 10px;
+
+}
+.text-field:focused {
+    -fx-prompt-text-fill: black;
+}
+
+.mainBackground {
+    -fx-background-color: #e6ffea;
+    -fx-background-radius: 20;
+}
+.header {
+    -fx-text-fill: #22D148;
+    -fx-font-family: "Cascadia Code";
+}
+.fontStd {
+    -fx-font-size: 17;
+    -fx-font-family: "Cascadia Code";
+}
+.fontStd2 {
+    -fx-font-size: 20;
+    -fx-font-family: "Cascadia Code";
+    -fx-background-color: #E1F8F6;
+}
+.fontButton {
+    -fx-font-size: 17;
+    -fx-font-family: "Cascadia Code";
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+.font15 {
+    -fx-font-size: 15;
+    -fx-font-family: "Cascadia Code";
+}
+.TextBorder {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #000000;
+    -fx-border-radius: 5;
+}
+.vien{
+    -fx-background-color: white;
+    -fx-border-color: #000000;
+    -fx-border-radius: 5;
+
+}
+.buttonPlus {
+    -fx-background-color: #22D148;
+    -fx-border-radius: 5;
+}
+
+
+/*Custom lai mau cho paginated table view*/
+.mfx-pagination .mfx-page:selected {
+    -fx-background-color: #22D148;
+    -fx-text-fill: white;
+}
+
+/*Custom lai font cho paginated table view*/
+.mfx-pagination-table-view {
+    -fx-font-family: "Cascadia Code";
+}
+
+/*Doi mau vien cho mfx textfield khi duoc focus (cái nó báo lỗi là bị lỏ á, đừng fix j hết nha :Đ)*/
+.mfx-text-field:focus-within {
+    -fx-border-color: #22D148;
+}
+
+.mfx-filter-pane .header #filterIcon:hover {
+    -fx-background-color: derive(#D5FFD4, 150%);
+}
+
+.mfx-filter-pane .header #filterIcon:hover .mfx-font-icon {
+    -mfx-color: #D5FFD4;
+}
+
+.mfx-filter-pane .mfx-combo-box {
+    -fx-background-color: #D5FFD4;
+    -fx-border-color: #ebebeb;
+    -fx-font-family: "Cascadia Code";
+    -fx-text-fill: -mfx-gray;
+}
+
+.mfx-combo-box .caret .mfx-ripple-generator {
+    -mfx-ripple-color: #D5FFD4;
+}
+
+.mfx-combo-box:focus-within .caret .mfx-font-icon {
+    -mfx-color: #22D148;
+}
+
+.mfx-combo-box-cell:hover {
+    -fx-background-color: #D5FFD4;
+}
+
+.mfx-combo-box-cell:selected {
+    -fx-background-color: #22D148;
+    -fx-highlight-text-fill: white;
+}
+
+.mfx-combo-box-cell .data-label {
+    -fx-font-family: "Cascadia Code";
+}
+
+.mfx-combo-box .floating-text{
+    -fx-text-fill: #22D148;
+    -fx-font-weight: bold;
+    -fx-font-family: "Cascadia Code";
+    -fx-font-size: 16px;
+}
+
+/*Custom line chart*/
+.chart-title {
+    -fx-font-family: "Cascadia Code";
+    -fx-text-fill: #000000;
+    -fx-font-weight: bold;
+}
+
+/*Custom cho table view header*/
+.mfx-table-column {
+    -fx-font-size: 16px;
+    -fx-font-family: "Cascadia Code";
+    -fx-text-fill: #000000;
+    -fx-font-weight: bold;
+}
+
+/*Custom font cho paginated table view*/
+.mfx-paginated-table-view {
+    -fx-font-size: 14px;
+    -fx-font-family: "Cascadia Code";
+}
+
+.mfx-combo-box {
+    -fx-font-size: 17px;
+    -fx-font-family: "Cascadia Code";
+}
+
+.mfx-text-field .text-field{
+    -fx-highlight-fill: #D5FFD4;
+}
+
+.mfx-date-picker .mfx-icon-wrapper .mfx-font-icon{
+    -mfx-color: #22D148;
+}
+
+.mfx-date-picker .mfx-icon-wrapper .mfx-ripple-generator {
+    -mfx-ripple-color: #D5FFD4;
+}
+
+.mfx-date-picker .date-picker-popup .months-combo:focus-within,
+.mfx-date-picker .date-picker-popup .years-combo:focus-within {
+    -fx-text-fill: #22D148;
+}
+
+.mfx-date-picker .date-picker-popup .months-combo,
+.mfx-date-picker .date-picker-popup .years-combo {
+    -fx-font-family: "Cascadia Code";
+}
+
+.mfx-date-cell:current {
+    -fx-text-fill: #22D148;
+}
+
+.mfx-date-cell:selected {
+    -fx-background-color: #22D148;
+}
+
+.mfx-info-dialog .header-label {
+    -fx-font-family: "Cascadia Code";
+    -fx-font-size: 24;
+}
+
+.mfx-info-dialog .content {
+    -fx-font-family: "Cascadia Code";
+    -fx-font-size: 16;
+    -fx-padding: 15, 5, 15, 0;
+}
+
+.rounded-anchor-panee {
+    -fx-border-color: black;
+    -fx-border-width: 2;
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+}
+
+.chart-series-line {
+    -fx-stroke: #22D148;
+}
+
+.default-color0.chart-line-symbol { -fx-background-color: #22D148, white; }
+
+.mfx-password-field:focus-within {
+    -fx-border-color: #22D148;
+}
+
